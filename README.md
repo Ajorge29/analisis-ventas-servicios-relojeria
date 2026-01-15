@@ -6,7 +6,7 @@ Proyecto de análisis orientado a comprender la relación entre ventas y servici
 La métrica central del análisis es **Servicios por cada 10 Ventas**, diseñada para facilitar la comparación entre periodos con distinto volumen de ventas.
 
 ## Dashboard
-![Dashboard](images/dashboard_preview.png)
+![Dashboard](images/dashboard_ventas_servicio_tecnico_powerbi.png)
 
 ## Herramientas
 - Power BI
